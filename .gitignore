@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local project datasets
+data/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
