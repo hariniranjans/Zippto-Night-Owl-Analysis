@@ -14,6 +14,19 @@ This project evaluates the financial sustainability of midnight
 delivery, customer purchasing behaviour, operational performance
 and the effectiveness of a free-delivery experiment.
 
+## Interactive Tableau Dashboard
+
+[View Live Dashboard](https://public.tableau.com/views/ZipptoNightOwlAnalysis_17981746988290/ExecutiveOverview)
+
+The interactive dashboard consists of three analytical views:
+
+- **Executive Overview** – Order trends, revenue, night order
+  share and delivery performance.
+- **Profitability Analysis** – Contribution margins, operating
+  costs and city-level profitability.
+- **Customer Behaviour & A/B Testing** – Repeat purchases,
+  free-delivery experiments and their financial impact.
+
 ## Business Problem
 
 The CFO expressed concerns regarding the financial losses
