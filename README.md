@@ -18,6 +18,8 @@ and the effectiveness of a free-delivery experiment.
 
 [View Live Dashboard](https://public.tableau.com/views/ZipptoNightOwlAnalysis_17981746988290/ExecutiveOverview)
 
+[📊 View Dashboard Screenshots](dashboards/)
+
 The interactive dashboard consists of three analytical views:
 
 - **Executive Overview** – Order trends, revenue, night order
