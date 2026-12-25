@@ -55,6 +55,7 @@ data, operational costs and experimental results.
 | Pandas | Data cleaning and transformation |
 | NumPy | Numerical calculations |
 | Jupyter Notebook | Analysis and documentation |
+| Tableau Public | Interactive dashboards and data visualization |
 | GitHub | Version control and project documentation |
 
 ## Dataset Overview
